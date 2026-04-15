@@ -1,0 +1,89 @@
+﻿<Window x:Class="WpfApp1.Windows.CatalogWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1.Windows"
+        mc:Ignorable="d"
+        Title="ООО ''Обувь'' - Каталог товаров" MinHeight="500" MinWidth="850" FontFamily="Times New Roman">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition Width="2*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="80"/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.ColumnSpan="4" Background="#7FFF00"/>
+
+        <Button Name="exitBTN" Content="Выйти" Width="150" Height="40" BorderBrush="#00FA9A" BorderThickness="2" Background="Transparent" FontSize="18" FontFamily="Times New Roman" VerticalAlignment="Center" HorizontalAlignment="Center" Click="exitBTN_Click"/>
+        <TextBlock Name="FIORoleUserTbl" FontSize="20" FontFamily="Times New Roman" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+        <Button Name="orderBTN" Visibility="Collapsed" Content="Заказы" Grid.Column="2" Width="150" Height="40" BorderBrush="#00FA9A" BorderThickness="2" Background="Transparent" FontSize="18" FontFamily="Times New Roman" VerticalAlignment="Center" HorizontalAlignment="Center" Click="orderBTN_Click"/>
+        <ScrollViewer Grid.Row="1" Grid.ColumnSpan="3">
+        <StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="Поиск: " FontSize="16"/>
+                    <TextBox Name="findTB" Width="200" FontSize="16" TextChanged="findTB_TextChanged"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="Отсортировать по: " FontSize="16"/>
+                    <ComboBox Name="sortCB" FontSize="16" SelectedIndex="0" SelectionChanged="sortCB_SelectionChanged">
+                        <ComboBoxItem>возрастанию</ComboBoxItem>
+                        <ComboBoxItem>убыванию</ComboBoxItem>
+                    </ComboBox>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <TextBlock Text="Отфильтровать по: " FontSize="16"/>
+                    <ComboBox Name="filterCB" FontSize="16" SelectedIndex="0" SelectionChanged="filterCB_SelectionChanged"></ComboBox>
+                </StackPanel>
+            
+            <ListView Name="itemsLV" HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch">
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                            <Border BorderThickness="2">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition/>
+                                        <ColumnDefinition Width="3*"/>
+                                        <ColumnDefinition/>
+                                    </Grid.ColumnDefinitions>
+
+                                    <Border BorderBrush="Black" BorderThickness="2" Margin="5">
+                                        <Image Source="{Binding Photo}" Width="200"/>
+                                    </Border>
+
+                                    <Border Grid.Column="1" BorderThickness="1" BorderBrush="Black" Margin="5">
+                                        <StackPanel Margin="5">
+                                            <TextBlock Text="{Binding CategoryType}" FontSize="16" FontWeight="Bold"/>
+                                            <TextBlock Text="{Binding DescriptionItem}" FontSize="16" MaxWidth="500" HorizontalAlignment="Left" TextWrapping="WrapWithOverflow"/>
+                                            <TextBlock Text="{Binding ManfacturerItem}" FontSize="16" />
+                                            <TextBlock Text="{Binding SupplierItem}" FontSize="16" />
+                                            <StackPanel Background="{Binding BackgroundPrice}" Orientation="Horizontal">
+                                                <TextBlock Text="{Binding PriceItem}" TextDecorations="{Binding TextDecor}" Foreground="{Binding ColorPrice}" FontSize="16" />
+                                                <TextBlock Text="{Binding NewPriceItem}" FontSize="16"  Margin="10 0 0 0"/>
+                                            </StackPanel>
+                                            <TextBlock Text="{Binding UMItem}" FontSize="16" />
+                                            <TextBlock Text="{Binding AmountInStorageItem}" Background="{Binding BackgroundAmountInStorage}" FontSize="16" />
+                                        </StackPanel>
+                                    </Border>
+                                    <Border Grid.Column="2" BorderBrush="Black" BorderThickness="2" Margin="5">
+                                        <TextBlock Text="{Binding Discount}" FontSize="16" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+                                    </Border>
+                                </Grid>
+                            </Border>
+                        
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+        </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Window>

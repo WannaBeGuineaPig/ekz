@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|c:\\users\\matwei\\source\\repos\\wpfapp1\\wpfapp1\\windows\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\windows\\catalogwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|c:\\users\\matwei\\source\\repos\\wpfapp1\\wpfapp1\\windows\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\windows\\catalogwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|c:\\users\\matwei\\source\\repos\\wpfapp1\\wpfapp1\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|c:\\users\\matwei\\source\\repos\\wpfapp1\\wpfapp1\\windows\\startwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\windows\\startwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|c:\\users\\matwei\\source\\repos\\wpfapp1\\wpfapp1\\windows\\startwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3F9AFA3-719C-40C6-9F10-945E8F04AFDD}|WpfApp1\\WpfApp1.csproj|solutionrelative:wpfapp1\\windows\\startwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Models\\Item.cs",
+              "RelativeToolTip": "WpfApp1\\Models\\Item.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:05:00.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CatalogWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\CatalogWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Windows\\CatalogWindow.xaml",
+              "ToolTip": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\CatalogWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\Windows\\CatalogWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T10:23:24.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CatalogWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\CatalogWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Windows\\CatalogWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\CatalogWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Windows\\CatalogWindow.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFUAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:25:41.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StartWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\StartWindow.xaml",
+              "RelativeDocumentMoniker": "WpfApp1\\Windows\\StartWindow.xaml",
+              "ToolTip": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\StartWindow.xaml",
+              "RelativeToolTip": "WpfApp1\\Windows\\StartWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-15T10:10:05.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StartWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\StartWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WpfApp1\\Windows\\StartWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Matwei\\source\\repos\\WpfApp1\\WpfApp1\\Windows\\StartWindow.xaml.cs",
+              "RelativeToolTip": "WpfApp1\\Windows\\StartWindow.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAIwB4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:23:00.325Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
